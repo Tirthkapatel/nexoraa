@@ -6,4 +6,3 @@ openpyxl
 python-multipart
 google-genai
 pydantic
-nexoraa
